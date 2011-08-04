@@ -6,3 +6,4 @@ Therefore SEOstats gathers data from Google, Yahoo, Majesticseo, SEOmoz, Alexa, 
 
 ##Table of contents
 * Live demos: https://github.com/eyecatchup/SEOstats/wiki/Demo
+* Adding child classes (naming convention): https://github.com/eyecatchup/SEOstats/wiki/Adding-new-child-classes-(naming-convention)
