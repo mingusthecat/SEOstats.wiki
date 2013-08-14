@@ -1,4 +1,9 @@
-I was asked several times what happened to the MajesticSEO sub-module. Short answer: I removed it as of request per MajesticSEO's CEO. His Email with some more detailed reasons can be found below. Hope this answers the question. Cheers.
+I was asked several times why I removed the MajesticSEO methods. 
+
+Short answer: I removed it as of request per MajesticSEO's CEO. 
+His Email with some more detailed reasons can be found below. 
+
+Cheers.
 
 > Hello,
 
