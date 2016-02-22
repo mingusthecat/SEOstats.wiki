@@ -1,0 +1,1 @@
+Questo progetto mi serve per creare una suite mobile di strumenti seo per ottimizzazione ed [indicizzazione di siti web](http://www.netseo.it). Per maggiori informazioni potete visitare il nostro sito web [www.neting.it](https://www.neting.it)
